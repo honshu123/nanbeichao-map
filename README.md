@@ -2,6 +2,9 @@
 
 一张 266–589 年政权疆域此消彼长的交互图。拖动年份轴看版图变化，点色块读政权详情。
 
+<sub>Interactive map of territorial change in the Jin and Southern–Northern Dynasties, 266–589.
+Drag the year axis, click a territory for its state, capital, peak extent and battles.</sub>
+
 **[▶ 在线查看](https://honshu123.github.io/nanbeichao-map/)**
 
 ![疆域图](docs/screenshot-main.jpg)
@@ -9,6 +12,12 @@
 单文件 HTML，纯 SVG 绘制，无依赖、无网络请求，可离线打开。
 
 ---
+
+## 什么情况下会用到它
+
+- 读《世说新语》《洛阳伽蓝记》或南北朝史，想看清某一年谁占着哪块地；
+- 讲课时要一张能当场拖年份的图，而不是翻十张静态地图；
+- 写东西要核对某个政权在某个年份的边界大致到哪儿。
 
 ## 怎么用
 
